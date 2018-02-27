@@ -1,0 +1,3 @@
+## Welcome to the team-ball wiki!
+
+More to come soon...
