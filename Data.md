@@ -4,4 +4,4 @@ Each folder contains a variable number of images. For example, sample 00.00 cont
     
 ![](http://neurofinder.codeneuro.org/components/assets/movie.gif) ![](http://neurofinder.codeneuro.org/components/assets/zooming.gif)    
     
-The image on the left represents the time-varying images in the training and testing data. The image on the right is the extract "regions of interest" (the pink regions on the right) that correspond to individual neurons, which is the goal to draw circles around the regions that contain neurons. 
+The image on the top represents the time-varying images in the training and testing data. The image on the bottom is the extract "regions of interest" (the pink regions on the right) that correspond to individual neurons, which is the goal to draw circles around the regions that contain neurons. 
