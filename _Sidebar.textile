@@ -1,0 +1,11 @@
+**Wiki**    
+    
+* "Home":https://github.com/dsp-uga/team-ball/wiki    
+    
+**Data**    
+    
+* "Data":https://github.com/dsp-uga/team-ball/wiki/Data    
+    
+**Method**    
+* "NMF":https://github.com/dsp-uga/team-ball/wiki/NMF    
+* "FCN":https://github.com/dsp-uga/team-ball/wiki/FCN
