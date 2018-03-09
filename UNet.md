@@ -14,5 +14,5 @@ Output from the network is a 64 x 80 which represents mask that should be learne
 Our U-Net implementation is based on an initial implementation by [raun1](https://github.com/raun1) although both network and parameters has been redesigned to match the U-Net paper's architecture as well as optimizations applied. 
 
 
-Reference:    
+# Reference:    
 Ronneberger, O., Fischer, P., & Brox, T. (2015, October). U-net: Convolutional networks for biomedical image segmentation. In International Conference on Medical image computing and computer-assisted intervention (pp. 234-241). Springer, Cham.
