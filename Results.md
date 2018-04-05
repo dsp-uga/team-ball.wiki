@@ -1,12 +1,5 @@
-Method| Configuration | Accuracy (Dice score)
---- | --- | ---
-FCN  | #epochs:1024, #batch:8 | 0.63
-FCN| #epochs:2048, #batch:8 |  0.68
-FCN| #epochs:3079, #batch:8 | 0.69
-FCN| #epochs:8182, #batch:8 | 0.76
-FCN| #epochs:10240, #batch:8 |0.77
-U-Net| #epochs:1024, #batch:4 | 0.65
-U-Net| #epochs:2048, #batch:4 |0.80
-U-Net| #epochs:4096, #batch:4 |0.90
-U-Net| #epochs:10240, #batch:8 |0.94
-NMF | |
+Method| Configuration | Dice (training) | Dice (testing)
+--- | --- | --- | ---
+FCN  | #epochs:124, #batch:16 | forgot | 0.243
+U-Net| #epochs:50, #batch:8 | 0.79 | 0.247
+U-Net| #epochs:100, #batch:8 | pending | pending
